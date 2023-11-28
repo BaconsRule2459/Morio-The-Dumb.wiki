@@ -1,0 +1,5 @@
+Once upon dumbness a random gnome guy was walking along a street and thinking about food.
+he and his father were arguing, when all of a sudden Morio Trips and presses a button which releases a hook that catches his father in the  
+pants and he crys in pain as Morio gets up and tries to help him but slips on a banana and hits the switch which then sends his father falling into a car crusher. Morio then  goes looking for his father back home.
+
+Morio Doesn't care about his father's death, and unluckily enough His father appears."father?" asks Morio. When he sees his father his father looks like a ghost, and the ghost hisses,"I'm a ghost now you fool". Morio replies, "what's a ghost?" and his father's ghost lunges at him and Morio Runs away. Whilst running he trips and falls and lands on a button that reads,Snowman maker and then his father gets turned into a snowman. and then someone sings a song. 🎵 Do you want to eat a snowman,or get whacked off a hill.By this giant fly, who you squashed, and now he wants revenge.Do you really want to die.Well I guess your dead, By this giant fly!! 🎵 A maths teacher called Baldi says
