@@ -1,0 +1,3 @@
+Morio was eating food when someone was at the door,It was the mail man. Morio opened the door and the mail man said,"I have a delivery for Morio." Morio was about to talk when there was a goofy looking spider, known as the dumbness spider, bite him, and immediately the mail man dropped dead as a wave of dumbness spread across the room, when he said something in a way that wasn't his normal talk/voice "FOOD!"....
+
+Everywhere that Morio went there was a wave of dead behind him and on the news there was a lot of reports of death in the USA.... All of them asking what could have done it and Baldi named it Morio-Itis
